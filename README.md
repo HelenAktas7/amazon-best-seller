@@ -1,0 +1,47 @@
+# Amazon En Çok Satan Kitaplar Analizi (2009–2019)
+
+Bu proje, Amazon'da **2009–2019** yılları arasında her yıl en çok satan 50 kitabın
+(toplam 550 liste girişi, 351 tekil kitap) Python ve pandas ile analiz edilmesini içerir.
+
+> **Notlar:**
+> - Veri seti **2009–2019** dönemini kapsar; güncel kitap pazarı trendlerini yansıtmaz.
+> - Aynı kitap birden fazla yıl listede yer alabildiği için (96 kitap birden fazla yıl listeye girmiştir) analizlerde **toplam liste girişi** ve **tekil kitap** ayrımı gözetilmiştir.
+
+## Tek Komutla Çalıştırma
+
+```bash
+pip install -r requirements.txt
+python main.py
+```
+
+Mini dashboard için:
+```bash
+streamlit run app.py
+```
+
+**Canlı Dashboard:** *(Streamlit Cloud'da yayınladıktan sonra linkini buraya yapıştır)*
+
+---
+
+## Grafikler ve Bulgular
+
+### 1. Yıllara Göre Ortalama Fiyat
+![Yıllara Göre Ortalama Fiyat](outputs/charts/avg_price_by_year.png)
+**Bulgu:** 2009'da $15.40 olan ortalama kitap fiyatı 2019'da $10.08'e gerileyerek 11 yılda yaklaşık %35 düşüş göstermiştir.
+
+### 2. Türe Göre Puan Dağılımı
+![Türe Göre Puan Dağılımı](outputs/charts/rating_distribution_by_genre.png)
+**Bulgu:** Fiction kitapların ortalama ve medyan puanı Non Fiction'dan hafifçe yüksek olsa da (4.65 vs. 4.60), puan yayılımı daha geniştir ve 3.3'e kadar düşen uç değerler içerir.
+
+### 3. Listeye En Çok Giren 10 Yazar
+![Listeye En Çok Giren 10 Yazar](outputs/charts/top_10_authors.png)
+**Bulgu:** Jeff Kinney 12 farklı kitapla listeye 12 kez girerken, American Psychological Association (10 giriş) ve Gallup (9 giriş) sıralamaya tek bir kitabın yıllar boyu tekrar etmesiyle girmiştir.
+
+---
+
+## Derinlemesine Sorular ve Sayısal Cevaplar
+
+1. **Yorum sayısı ile puan arasında ilişki var mı?**
+   *(Buraya `main.py` çıktısındaki Pearson `r` ve Spearman `rho` değerlerini yazıp 1 cümleyle yorumla.)*
+2. **Pahalı kitaplar daha mı az puan alıyor?**
+   *(Buraya tüm 550 giriş ile 351 tekil kitap arasındaki korelasyon farkını ve `$0`, `$1-$10`, `$11-$20`, `$21+` ortalamalarını yazıp 1 cümleyle yorumla.)*
