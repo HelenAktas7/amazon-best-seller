@@ -19,8 +19,7 @@ Mini dashboard için:
 streamlit run app.py
 ```
 
-**Canlı Dashboard:** *(Streamlit Cloud'da yayınladıktan sonra linkini buraya yapıştır)*
-
+**Canlı Dashboard:** https://amazon-best-seller-bq5gwlrz54fbuqskpsxjc5.streamlit.app/
 ---
 
 ## Grafikler ve Bulgular
