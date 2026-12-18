@@ -42,6 +42,7 @@ streamlit run app.py
 ## Derinlemesine Sorular ve Sayısal Cevaplar
 
 1. **Yorum sayısı ile puan arasında ilişki var mı?**
-   *(Buraya `main.py` çıktısındaki Pearson `r` ve Spearman `rho` değerlerini yazıp 1 cümleyle yorumla.)*
+   Tüm girişlerde (`n=550`) Pearson `r = -0.002` / Spearman `rho = 0.200`, tekil kitaplarda (`n=351`) Pearson `r = -0.056` / Spearman `rho = 0.107` bulunmuştur. Yorum sayısı ile puan arasında doğrusal bir ilişki yoktur; çok yorum almak daha yüksek puanı garanti etmemektedir.
+
 2. **Pahalı kitaplar daha mı az puan alıyor?**
-   *(Buraya tüm 550 giriş ile 351 tekil kitap arasındaki korelasyon farkını ve `$0`, `$1-$10`, `$11-$20`, `$21+` ortalamalarını yazıp 1 cümleyle yorumla.)*
+   Tüm girişlerde (`n=550`) zayıf negatif ilişki görünse de (`r = -0.133`, `rho = -0.231`), tekrar eden yıllar çıkarıldığında (`n=351`) ilişki neredeyse sıfırlanır (`r = -0.026`, `rho = -0.089`). Tekil kitaplarda fiyat segmentine göre ortalama puanlar `$0` için **4.75**, `$1–$10` için **4.63**, `$11–$20` için **4.56** ve `$21+` için **4.66**'dır; dolayısıyla pahalı kitaplar daha düşük puan almamaktadır.
